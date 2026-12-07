@@ -23,4 +23,5 @@ but have created the kops instance clusters and havent uploaded it
 11---> kubectl describe ingress (get the end point and connect it to the domain,address(domain) to match with load balancer ,  DNS --- CNAME + vprofile +value(endpoint what we got of loadbalancer
 12---> http://domain
 13--->username - admin_vp same pass
-14--->
+14---> to delete (kubectl delete -f .) 
+kops delete cluster --name==
